@@ -1,0 +1,12 @@
+{
+  "products": [
+    { "id": 1, "name": "Компьютер A", "description": "Описание компьютера A" },
+    { "id": 2, "name": "Компьютер B", "description": "Описание компьютера B" },
+    { "id": 3, "name": "Компьютер C", "description": "Описание компьютера C" }
+  ],
+  "comments": [
+    { "id": 1, "productId": 1, "text": "Отличный товар!" },
+    { "id": 2, "productId": 2, "text": "Не понравилось" },
+    { "id": 3, "productId": 1, "text": "Очень хороший" }
+  ]
+}
