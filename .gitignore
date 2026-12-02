@@ -1,6 +1,8 @@
 node_modules
 .idea
+.venv/
 backend/app/db.sqlite3
+backend/app/media/
 backend/app/app/__pycache__
 backend/app/*/__pycache__
 backend/app/*/*/__pycache__
